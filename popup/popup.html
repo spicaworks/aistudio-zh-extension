@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google AI Studio 汉化</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="title-group">
+        <img src="../icons/icon48.png" alt="图标" class="logo">
+        <div>
+          <h1 class="title">Google AI Studio 汉化</h1>
+          <span class="version">v1.0.0 · 纯本地运行</span>
+        </div>
+      </div>
+      <span id="statusBadge" class="badge badge-active">已开启</span>
+    </header>
+
+    <section class="card">
+      <label class="switch-row" for="toggleEnabled">
+        <div class="switch-info">
+          <span class="switch-label">启用界面汉化</span>
+          <span class="switch-desc">只翻译菜单与设置，不改动对话内容</span>
+        </div>
+        <input type="checkbox" id="toggleEnabled" class="switch-input" checked>
+        <span class="switch-slider"></span>
+      </label>
+
+      <div class="divider"></div>
+
+      <label class="switch-row" for="toggleSamples">
+        <div class="switch-info">
+          <span class="switch-label">汉化首页示例提示词</span>
+          <span class="switch-desc">翻译欢迎页的推荐尝试问题</span>
+        </div>
+        <input type="checkbox" id="toggleSamples" class="switch-input" checked>
+        <span class="switch-slider"></span>
+      </label>
+    </section>
+
+    <section class="status-box" id="pageStatus">
+      正在检测当前页面...
+    </section>
+
+    <footer class="footer">
+      <button id="btnRescan" class="btn-primary" type="button">立即重新扫描</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
